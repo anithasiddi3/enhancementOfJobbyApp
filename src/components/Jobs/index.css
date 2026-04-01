@@ -1,0 +1,9 @@
+.jobs-bg-container {
+  min-height: 100vh;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.jobs-temp-heading {
+  padding: 32px;
+}
